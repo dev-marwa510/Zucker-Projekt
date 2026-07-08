@@ -1,0 +1,209 @@
+header {
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 5px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.navbar {
+    background-color: #fcfae8;
+}
+
+a {
+    color: rgb(81, 53, 17);
+    text-decoration: underline;
+}
+
+.Werbung {
+    display: none;
+}
+
+#zuckerbild {
+    max-width: 250px;
+    max-height: 120px;
+    padding: 5px;
+    float: right;
+    background-color: white;
+}
+
+#zuckerbild2 {
+    float: left;
+    max-width: 250px;
+    max-height: 150px;
+    padding: 5px;
+}
+
+#zuckerbild3 {
+    float: right;
+    max-width: 240px;
+    max-height: 140px;
+    padding: 5px;
+}
+
+.theText {
+    padding: 8px;
+    flex-wrap: wrap;
+}
+
+.uberschrift {
+    background-color: rgb(209, 200, 188);
+    padding: 1%;
+}
+
+.comment-section {
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #fcfae8;
+}
+
+.comment {
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: white;
+}
+
+.comment .name {
+    font-weight: bold;
+}
+
+.comment .timestamp {
+    font-size: 0.8em;
+    color: #888;
+}
+
+.comment .message {
+    margin-top: 5px;
+}
+
+footer {
+    background-color: rgb(209, 200, 188);
+    padding: 2px;
+    text-align: center;
+    clear: both;
+    height:auto;
+}
+
+@media screen and (min-width: 700px) {
+    .theText {
+        padding: 8px;
+        flex-wrap: wrap;
+        line-height: 1.5;
+        font-size: 20px;
+    }
+
+    .Werbung {
+        display: none;
+    }
+
+    #zuckerbild {
+        max-width: 324px;
+        max-height: 180px;
+        padding: 5px;
+        float: right;
+        background-color: white;
+    }
+
+    #zuckerbild2 {
+        float: left;
+        max-width: 324px;
+        max-height: 218px;
+        padding: 5px;
+    }
+
+    #zuckerbild3 {
+        float: right;
+        max-width: 350px;
+        max-height: 250px;
+        padding: 5px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .mainContent {
+        margin-right: 220px;
+    }
+
+    .Werbung {
+        float: right;
+        width: 200px;
+        padding: 20px;
+        display: block;
+    }
+
+    .Werbung img {
+        max-width: 100%;
+        height: auto;
+        padding-top: 100px;
+        padding-left: 10px;
+    }
+
+    .uberschrift {
+        background-color: rgb(209, 200, 188);
+        padding: 1%;
+        font-size: 35px;
+    }
+
+    .theText {
+        padding: 8px;
+        flex-wrap: wrap;
+        line-height: 1.5;
+        font-size: 25px;
+    }
+
+    #zuckerbild {
+        max-width: 400px;
+        max-height: 200px;
+        padding: 5px;
+        float: right;
+        background-color: white;
+    }
+
+    #zuckerbild2 {
+        float: left;
+        max-width: 380px;
+        max-height: 240px;
+        padding: 10px;
+    }
+
+    #zuckerbild3 {
+        float: right;
+        max-width: 350px;
+        max-height: 250px;
+        padding: 5px;
+    }
+}
+
+@media screen and (min-width: 1700px) {
+    .theText {
+        padding: 8px;
+        flex-wrap: wrap;
+        line-height: 1.5;
+        font-size: 25px;
+    }
+
+    #zuckerbild {
+        max-width: 400px;
+        max-height: 200px;
+        padding: 5px;
+        float: right;
+        background-color: white;
+    }
+
+    #zuckerbild2 {
+        float: left;
+        max-width: 380px;
+        max-height: 240px;
+        padding: 10px;
+    }
+
+    #zuckerbild3 {
+        float: right;
+        max-width: 350px;
+        max-height: 250px;
+        padding: 5px;
+    }
+}
